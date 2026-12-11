@@ -1,0 +1,1 @@
+# Desenvolvimento assistido por ia
